@@ -1,0 +1,6 @@
+{
+  "name": "PureQR — Private QR Code Generator",
+  "description": "Free, private, client-side QR code generator for links, Wi-Fi, WhatsApp, UPI payments, contacts, and text with instant live preview and high-res PNG/SVG export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
